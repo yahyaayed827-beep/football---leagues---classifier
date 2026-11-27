@@ -28,4 +28,4 @@ The model looks at a club logo and classifies it into one of 6 leagues:
 - `weights.bin`: trained weights
 
 ## Try it
-[حط رابط Upload my model هنا لو عملته]
+[(https://teachablemachine.withgoogle.com/models/[...]]
